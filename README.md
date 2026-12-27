@@ -1,12 +1,25 @@
-# M3PracticaFinal-Frontend
+# SpiderSAP — Frontend Practice
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Academic React application exploring authentication, protected navigation and user management.
 
-Currently, two official plugins are available:
+## Application structure
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Login and registration components.
+- Protected dashboard and user management routes.
+- Authentication context, reusable hooks, and API services.
+- Vitest and React Testing Library configuration, including `src/App.test.jsx`.
 
-## Expanding the ESLint configuration
+## Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+React, Vite, Material UI, React Router, Axios, Tailwind CSS configuration and Vitest.
+
+## Local development
+
+```bash
+npm install
+npm run dev
+```
+
+Other scripts: `npm run build`, `npm run lint` and `npm run test`. The original backend configuration may be required to exercise authentication and user management.
+
+This repository represents an academic frontend iteration rather than a production service.
